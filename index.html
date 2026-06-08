@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk Kak Repa 💖</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ffe1ec,#fff7fb);overflow:hidden}
+.card{max-width:1000px;margin:20px auto;background:#fff8fb;border-radius:25px;padding:20px;text-align:center}
+img{max-width:320px}
+.btn{background:#ff7cab;color:#fff;padding:14px 28px;border-radius:15px;text-decoration:none;font-weight:bold}
+#surat{display:none}
+.petal{position:fixed;top:-20px;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+<script>
+function buka(){
+ document.getElementById('awal').style.display='none';
+ document.getElementById('surat').style.display='block';
+}
+</script>
+</head>
+<body>
+<div class="petal" style="left:10%;animation-duration:8s">🌸</div>
+<div class="petal" style="left:30%;animation-duration:12s">🌸</div>
+<div class="petal" style="left:60%;animation-duration:9s">🌸</div>
+
+<div id="awal" class="card">
+<h1>Untuk Kak Repa Tersayang 💖</h1>
+<img src="kucing.png" alt="kucing">
+<p>Kucing lucuu membawa bunga spesial untuk kakak 🌷</p>
+<button class="btn" onclick="buka()">💌 Buka Surat Spesial</button>
+</div>
+
+<div id="surat" class="card">
+<h1>🌸 Surat Untuk Kak Repa 🌸</h1>
+<p>Bunga bermekaran dan surat terbuka untuk kakak ✨</p>
+<p>Terima kasih sudah meluangkan waktu untuk melihat ini 💕</p>
+<a class="btn" href="Kartu_Ucapan_Osiss_FullPage.pdf">📕 Buka PDF</a>
+<p>MAKASIH UDAH LIATT BYEE BYEE KAKK 🫶</p>
+</div>
+</body>
+</html>
